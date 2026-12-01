@@ -6,6 +6,7 @@
   "files": [
     "lib"
   ],
+  "sideEffects": false,
   "scripts": {
     "build": "rimraf lib && babel src --out-dir lib",
     "flow": "flow",
