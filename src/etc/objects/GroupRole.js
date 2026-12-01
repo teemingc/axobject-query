@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const GroupRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const GroupRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

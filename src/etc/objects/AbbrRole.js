@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const AbbrRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const AbbrRole = {
   relatedConcepts: [
     {
       module: 'HTML',

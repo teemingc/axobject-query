@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MarkRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MarkRole = {
   relatedConcepts: [
     {
       module: 'HTML',

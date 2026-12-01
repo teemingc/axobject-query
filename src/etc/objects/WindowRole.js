@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const WindowRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const WindowRole = {
   relatedConcepts: [],
   type: 'window',
 };

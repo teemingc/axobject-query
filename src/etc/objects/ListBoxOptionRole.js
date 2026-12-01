@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ListBoxOptionRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ListBoxOptionRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

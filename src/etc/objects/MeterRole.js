@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MeterRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MeterRole = {
   relatedConcepts: [
     {
       module: 'HTML',

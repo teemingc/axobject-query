@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const CheckBoxRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const CheckBoxRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

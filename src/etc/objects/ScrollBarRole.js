@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ScrollBarRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ScrollBarRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

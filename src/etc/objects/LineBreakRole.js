@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const LineBreakRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const LineBreakRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SplitterRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SplitterRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SpinButtonPartRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SpinButtonPartRole = {
   relatedConcepts: [],
   type: 'structure',
 };

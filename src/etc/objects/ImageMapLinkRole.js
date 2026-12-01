@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ImageMapLinkRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ImageMapLinkRole = {
   relatedConcepts: [],
   type: 'widget',
 };

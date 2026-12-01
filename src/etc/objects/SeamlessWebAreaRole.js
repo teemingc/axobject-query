@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SeamlessWebAreaRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SeamlessWebAreaRole = {
   relatedConcepts: [],
   type: 'structure',
 };

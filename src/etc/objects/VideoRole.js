@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const VideoRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const VideoRole = {
   relatedConcepts: [
     {
       module: 'HTML',

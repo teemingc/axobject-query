@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const DialogRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const DialogRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

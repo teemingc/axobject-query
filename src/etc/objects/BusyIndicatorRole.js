@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const BusyIndicatorRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const BusyIndicatorRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

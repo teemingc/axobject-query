@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const BlockquoteRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const BlockquoteRole = {
   relatedConcepts: [
     {
       module: 'HTML',

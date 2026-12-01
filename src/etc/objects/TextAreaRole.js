@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TextAreaRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TextAreaRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

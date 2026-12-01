@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TabRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TabRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ImageMapRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ImageMapRole = {
   relatedConcepts: [
     {
       module: 'HTML',

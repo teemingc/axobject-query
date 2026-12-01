@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MenuItemCheckBoxRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MenuItemCheckBoxRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

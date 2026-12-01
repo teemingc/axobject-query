@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MarqueeRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MarqueeRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

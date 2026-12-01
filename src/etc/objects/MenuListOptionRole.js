@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MenuListOptionRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MenuListOptionRole = {
   relatedConcepts: [],
   type: 'widget',
 };

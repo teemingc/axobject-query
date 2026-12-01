@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SpinButtonRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SpinButtonRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

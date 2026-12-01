@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const RubyRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RubyRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ComboBoxRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ComboBoxRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

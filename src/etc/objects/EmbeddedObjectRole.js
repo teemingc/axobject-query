@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const EmbeddedObjectRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const EmbeddedObjectRole = {
   relatedConcepts: [
     {
       module: 'HTML',

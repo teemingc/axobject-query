@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const DescriptionListDetailRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const DescriptionListDetailRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const BannerRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const BannerRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

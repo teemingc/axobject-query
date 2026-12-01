@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const IgnoredRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const IgnoredRole = {
   relatedConcepts: [],
   type: 'structure',
 };

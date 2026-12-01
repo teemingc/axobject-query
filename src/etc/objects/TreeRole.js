@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TreeRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TreeRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

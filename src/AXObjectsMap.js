@@ -1,137 +1,131 @@
-/**
- * @flow
- */
+import { create_map } from './util/create_map.js';
+import AbbrRole from './etc/objects/AbbrRole.js';
+import AlertDialogRole from './etc/objects/AlertDialogRole.js';
+import AlertRole from './etc/objects/AlertRole.js';
+import AnnotationRole from './etc/objects/AnnotationRole.js';
+import ApplicationRole from './etc/objects/ApplicationRole.js';
+import ArticleRole from './etc/objects/ArticleRole.js';
+import AudioRole from './etc/objects/AudioRole.js';
+import BannerRole from './etc/objects/BannerRole.js';
+import BlockquoteRole from './etc/objects/BlockquoteRole.js';
+import BusyIndicatorRole from './etc/objects/BusyIndicatorRole.js';
+import ButtonRole from './etc/objects/ButtonRole.js';
+import CanvasRole from './etc/objects/CanvasRole.js';
+import CaptionRole from './etc/objects/CaptionRole.js';
+import CellRole from './etc/objects/CellRole.js';
+import CheckBoxRole from './etc/objects/CheckBoxRole.js';
+import ColorWellRole from './etc/objects/ColorWellRole.js';
+import ColumnHeaderRole from './etc/objects/ColumnHeaderRole.js';
+import ColumnRole from './etc/objects/ColumnRole.js';
+import ComboBoxRole from './etc/objects/ComboBoxRole.js';
+import ComplementaryRole from './etc/objects/ComplementaryRole.js';
+import ContentInfoRole from './etc/objects/ContentInfoRole.js';
+import DateRole from './etc/objects/DateRole.js';
+import DateTimeRole from './etc/objects/DateTimeRole.js';
+import DefinitionRole from './etc/objects/DefinitionRole.js';
+import DescriptionListDetailRole from './etc/objects/DescriptionListDetailRole.js';
+import DescriptionListRole from './etc/objects/DescriptionListRole.js';
+import DescriptionListTermRole from './etc/objects/DescriptionListTermRole.js';
+import DetailsRole from './etc/objects/DetailsRole.js';
+import DialogRole from './etc/objects/DialogRole.js';
+import DirectoryRole from './etc/objects/DirectoryRole.js';
+import DisclosureTriangleRole from './etc/objects/DisclosureTriangleRole.js';
+import DivRole from './etc/objects/DivRole.js';
+import DocumentRole from './etc/objects/DocumentRole.js';
+import EmbeddedObjectRole from './etc/objects/EmbeddedObjectRole.js';
+import FeedRole from './etc/objects/FeedRole.js';
+import FigcaptionRole from './etc/objects/FigcaptionRole.js';
+import FigureRole from './etc/objects/FigureRole.js';
+import FooterRole from './etc/objects/FooterRole.js';
+import FormRole from './etc/objects/FormRole.js';
+import GridRole from './etc/objects/GridRole.js';
+import GroupRole from './etc/objects/GroupRole.js';
+import HeadingRole from './etc/objects/HeadingRole.js';
+import IframePresentationalRole from './etc/objects/IframePresentationalRole.js';
+import IframeRole from './etc/objects/IframeRole.js';
+import IgnoredRole from './etc/objects/IgnoredRole.js';
+import ImageMapLinkRole from './etc/objects/ImageMapLinkRole.js';
+import ImageMapRole from './etc/objects/ImageMapRole.js';
+import ImageRole from './etc/objects/ImageRole.js';
+import InlineTextBoxRole from './etc/objects/InlineTextBoxRole.js';
+import InputTimeRole from './etc/objects/InputTimeRole.js';
+import LabelRole from './etc/objects/LabelRole.js';
+import LegendRole from './etc/objects/LegendRole.js';
+import LineBreakRole from './etc/objects/LineBreakRole.js';
+import LinkRole from './etc/objects/LinkRole.js';
+import ListBoxOptionRole from './etc/objects/ListBoxOptionRole.js';
+import ListBoxRole from './etc/objects/ListBoxRole.js';
+import ListItemRole from './etc/objects/ListItemRole.js';
+import ListMarkerRole from './etc/objects/ListMarkerRole.js';
+import ListRole from './etc/objects/ListRole.js';
+import LogRole from './etc/objects/LogRole.js';
+import MainRole from './etc/objects/MainRole.js';
+import MarkRole from './etc/objects/MarkRole.js';
+import MarqueeRole from './etc/objects/MarqueeRole.js';
+import MathRole from './etc/objects/MathRole.js';
+import MenuBarRole from './etc/objects/MenuBarRole.js';
+import MenuButtonRole from './etc/objects/MenuButtonRole.js';
+import MenuItemRole from './etc/objects/MenuItemRole.js';
+import MenuItemCheckBoxRole from './etc/objects/MenuItemCheckBoxRole.js';
+import MenuItemRadioRole from './etc/objects/MenuItemRadioRole.js';
+import MenuListOptionRole from './etc/objects/MenuListOptionRole.js';
+import MenuListPopupRole from './etc/objects/MenuListPopupRole.js';
+import MenuRole from './etc/objects/MenuRole.js';
+import MeterRole from './etc/objects/MeterRole.js';
+import NavigationRole from './etc/objects/NavigationRole.js';
+import NoneRole from './etc/objects/NoneRole.js';
+import NoteRole from './etc/objects/NoteRole.js';
+import OutlineRole from './etc/objects/OutlineRole.js';
+import ParagraphRole from './etc/objects/ParagraphRole.js';
+import PopUpButtonRole from './etc/objects/PopUpButtonRole.js';
+import PreRole from './etc/objects/PreRole.js';
+import PresentationalRole from './etc/objects/PresentationalRole.js';
+import ProgressIndicatorRole from './etc/objects/ProgressIndicatorRole.js';
+import RadioButtonRole from './etc/objects/RadioButtonRole.js';
+import RadioGroupRole from './etc/objects/RadioGroupRole.js';
+import RegionRole from './etc/objects/RegionRole.js';
+import RootWebAreaRole from './etc/objects/RootWebAreaRole.js';
+import RowHeaderRole from './etc/objects/RowHeaderRole.js';
+import RowRole from './etc/objects/RowRole.js';
+import RubyRole from './etc/objects/RubyRole.js';
+import RulerRole from './etc/objects/RulerRole.js';
+import ScrollAreaRole from './etc/objects/ScrollAreaRole.js';
+import ScrollBarRole from './etc/objects/ScrollBarRole.js';
+import SeamlessWebAreaRole from './etc/objects/SeamlessWebAreaRole.js';
+import SearchRole from './etc/objects/SearchRole.js';
+import SearchBoxRole from './etc/objects/SearchBoxRole.js';
+import SliderRole from './etc/objects/SliderRole.js';
+import SliderThumbRole from './etc/objects/SliderThumbRole.js';
+import SpinButtonRole from './etc/objects/SpinButtonRole.js';
+import SpinButtonPartRole from './etc/objects/SpinButtonPartRole.js';
+import SplitterRole from './etc/objects/SplitterRole.js';
+import StaticTextRole from './etc/objects/StaticTextRole.js';
+import StatusRole from './etc/objects/StatusRole.js';
+import SVGRootRole from './etc/objects/SVGRootRole.js';
+import SwitchRole from './etc/objects/SwitchRole.js';
+import TabGroupRole from './etc/objects/TabGroupRole.js';
+import TabRole from './etc/objects/TabRole.js';
+import TableHeaderContainerRole from './etc/objects/TableHeaderContainerRole.js';
+import TableRole from './etc/objects/TableRole.js';
+import TabListRole from './etc/objects/TabListRole.js';
+import TabPanelRole from './etc/objects/TabPanelRole.js';
+import TermRole from './etc/objects/TermRole.js';
+import TextAreaRole from './etc/objects/TextAreaRole.js';
+import TextFieldRole from './etc/objects/TextFieldRole.js';
+import TimeRole from './etc/objects/TimeRole.js';
+import TimerRole from './etc/objects/TimerRole.js';
+import ToggleButtonRole from './etc/objects/ToggleButtonRole.js';
+import ToolbarRole from './etc/objects/ToolbarRole.js';
+import TreeRole from './etc/objects/TreeRole.js';
+import TreeGridRole from './etc/objects/TreeGridRole.js';
+import TreeItemRole from './etc/objects/TreeItemRole.js';
+import UserInterfaceTooltipRole from './etc/objects/UserInterfaceTooltipRole.js';
+import VideoRole from './etc/objects/VideoRole.js';
+import WebAreaRole from './etc/objects/WebAreaRole.js';
+import WindowRole from './etc/objects/WindowRole.js';
 
-import iterationDecorator from './util/iterationDecorator';
-import AbbrRole from './etc/objects/AbbrRole';
-import AlertDialogRole from './etc/objects/AlertDialogRole';
-import AlertRole from './etc/objects/AlertRole';
-import AnnotationRole from './etc/objects/AnnotationRole';
-import ApplicationRole from './etc/objects/ApplicationRole';
-import ArticleRole from './etc/objects/ArticleRole';
-import AudioRole from './etc/objects/AudioRole';
-import BannerRole from './etc/objects/BannerRole';
-import BlockquoteRole from './etc/objects/BlockquoteRole';
-import BusyIndicatorRole from './etc/objects/BusyIndicatorRole';
-import ButtonRole from './etc/objects/ButtonRole';
-import CanvasRole from './etc/objects/CanvasRole';
-import CaptionRole from './etc/objects/CaptionRole';
-import CellRole from './etc/objects/CellRole';
-import CheckBoxRole from './etc/objects/CheckBoxRole';
-import ColorWellRole from './etc/objects/ColorWellRole';
-import ColumnHeaderRole from './etc/objects/ColumnHeaderRole';
-import ColumnRole from './etc/objects/ColumnRole';
-import ComboBoxRole from './etc/objects/ComboBoxRole';
-import ComplementaryRole from './etc/objects/ComplementaryRole';
-import ContentInfoRole from './etc/objects/ContentInfoRole';
-import DateRole from './etc/objects/DateRole';
-import DateTimeRole from './etc/objects/DateTimeRole';
-import DefinitionRole from './etc/objects/DefinitionRole';
-import DescriptionListDetailRole from './etc/objects/DescriptionListDetailRole';
-import DescriptionListRole from './etc/objects/DescriptionListRole';
-import DescriptionListTermRole from './etc/objects/DescriptionListTermRole';
-import DetailsRole from './etc/objects/DetailsRole';
-import DialogRole from './etc/objects/DialogRole';
-import DirectoryRole from './etc/objects/DirectoryRole';
-import DisclosureTriangleRole from './etc/objects/DisclosureTriangleRole';
-import DivRole from './etc/objects/DivRole';
-import DocumentRole from './etc/objects/DocumentRole';
-import EmbeddedObjectRole from './etc/objects/EmbeddedObjectRole';
-import FeedRole from './etc/objects/FeedRole';
-import FigcaptionRole from './etc/objects/FigcaptionRole';
-import FigureRole from './etc/objects/FigureRole';
-import FooterRole from './etc/objects/FooterRole';
-import FormRole from './etc/objects/FormRole';
-import GridRole from './etc/objects/GridRole';
-import GroupRole from './etc/objects/GroupRole';
-import HeadingRole from './etc/objects/HeadingRole';
-import IframePresentationalRole from './etc/objects/IframePresentationalRole';
-import IframeRole from './etc/objects/IframeRole';
-import IgnoredRole from './etc/objects/IgnoredRole';
-import ImageMapLinkRole from './etc/objects/ImageMapLinkRole';
-import ImageMapRole from './etc/objects/ImageMapRole';
-import ImageRole from './etc/objects/ImageRole';
-import InlineTextBoxRole from './etc/objects/InlineTextBoxRole';
-import InputTimeRole from './etc/objects/InputTimeRole';
-import LabelRole from './etc/objects/LabelRole';
-import LegendRole from './etc/objects/LegendRole';
-import LineBreakRole from './etc/objects/LineBreakRole';
-import LinkRole from './etc/objects/LinkRole';
-import ListBoxOptionRole from './etc/objects/ListBoxOptionRole';
-import ListBoxRole from './etc/objects/ListBoxRole';
-import ListItemRole from './etc/objects/ListItemRole';
-import ListMarkerRole from './etc/objects/ListMarkerRole';
-import ListRole from './etc/objects/ListRole';
-import LogRole from './etc/objects/LogRole';
-import MainRole from './etc/objects/MainRole';
-import MarkRole from './etc/objects/MarkRole';
-import MarqueeRole from './etc/objects/MarqueeRole';
-import MathRole from './etc/objects/MathRole';
-import MenuBarRole from './etc/objects/MenuBarRole';
-import MenuButtonRole from './etc/objects/MenuButtonRole';
-import MenuItemRole from './etc/objects/MenuItemRole';
-import MenuItemCheckBoxRole from './etc/objects/MenuItemCheckBoxRole';
-import MenuItemRadioRole from './etc/objects/MenuItemRadioRole';
-import MenuListOptionRole from './etc/objects/MenuListOptionRole';
-import MenuListPopupRole from './etc/objects/MenuListPopupRole';
-import MenuRole from './etc/objects/MenuRole';
-import MeterRole from './etc/objects/MeterRole';
-import NavigationRole from './etc/objects/NavigationRole';
-import NoneRole from './etc/objects/NoneRole';
-import NoteRole from './etc/objects/NoteRole';
-import OutlineRole from './etc/objects/OutlineRole';
-import ParagraphRole from './etc/objects/ParagraphRole';
-import PopUpButtonRole from './etc/objects/PopUpButtonRole';
-import PreRole from './etc/objects/PreRole';
-import PresentationalRole from './etc/objects/PresentationalRole';
-import ProgressIndicatorRole from './etc/objects/ProgressIndicatorRole';
-import RadioButtonRole from './etc/objects/RadioButtonRole';
-import RadioGroupRole from './etc/objects/RadioGroupRole';
-import RegionRole from './etc/objects/RegionRole';
-import RootWebAreaRole from './etc/objects/RootWebAreaRole';
-import RowHeaderRole from './etc/objects/RowHeaderRole';
-import RowRole from './etc/objects/RowRole';
-import RubyRole from './etc/objects/RubyRole';
-import RulerRole from './etc/objects/RulerRole';
-import ScrollAreaRole from './etc/objects/ScrollAreaRole';
-import ScrollBarRole from './etc/objects/ScrollBarRole';
-import SeamlessWebAreaRole from './etc/objects/SeamlessWebAreaRole';
-import SearchRole from './etc/objects/SearchRole';
-import SearchBoxRole from './etc/objects/SearchBoxRole';
-import SliderRole from './etc/objects/SliderRole';
-import SliderThumbRole from './etc/objects/SliderThumbRole';
-import SpinButtonRole from './etc/objects/SpinButtonRole';
-import SpinButtonPartRole from './etc/objects/SpinButtonPartRole';
-import SplitterRole from './etc/objects/SplitterRole';
-import StaticTextRole from './etc/objects/StaticTextRole';
-import StatusRole from './etc/objects/StatusRole';
-import SVGRootRole from './etc/objects/SVGRootRole';
-import SwitchRole from './etc/objects/SwitchRole';
-import TabGroupRole from './etc/objects/TabGroupRole';
-import TabRole from './etc/objects/TabRole';
-import TableHeaderContainerRole from './etc/objects/TableHeaderContainerRole';
-import TableRole from './etc/objects/TableRole';
-import TabListRole from './etc/objects/TabListRole';
-import TabPanelRole from './etc/objects/TabPanelRole';
-import TermRole from './etc/objects/TermRole';
-import TextAreaRole from './etc/objects/TextAreaRole';
-import TextFieldRole from './etc/objects/TextFieldRole';
-import TimeRole from './etc/objects/TimeRole';
-import TimerRole from './etc/objects/TimerRole';
-import ToggleButtonRole from './etc/objects/ToggleButtonRole';
-import ToolbarRole from './etc/objects/ToolbarRole';
-import TreeRole from './etc/objects/TreeRole';
-import TreeGridRole from './etc/objects/TreeGridRole';
-import TreeItemRole from './etc/objects/TreeItemRole';
-import UserInterfaceTooltipRole from './etc/objects/UserInterfaceTooltipRole';
-import VideoRole from './etc/objects/VideoRole';
-import WebAreaRole from './etc/objects/WebAreaRole';
-import WindowRole from './etc/objects/WindowRole';
-
-type TAXObjectsTuple = [AXObjectName, AXObjectModelDefinition];
-type TAXObjects = Array<TAXObjectsTuple>;
-
-const AXObjects: TAXObjects = [
+/** @type {import('./types.js').TAXObjects} */
+const AXObjects = [
   ['AbbrRole', AbbrRole],
   ['AlertDialogRole', AlertDialogRole],
   ['AlertRole', AlertRole],
@@ -258,40 +252,4 @@ const AXObjects: TAXObjects = [
   ['WindowRole', WindowRole]
 ];
 
-const AXObjectsMap: TAXObjectQueryMap<
-  TAXObjects,
-  AXObjectName,
-  AXObjectModelDefinition,
-> = {
-  entries: function (): TAXObjects {
-    return AXObjects;
-  },
-  forEach: function (
-    fn: (AXObjectModelDefinition, AXObjectName, TAXObjects) => void,
-    thisArg: any = null,
-  ): void {
-    for (let [key, values] of AXObjects) {
-      fn.call(thisArg, values, key, AXObjects);
-    }
-  },
-  get: function (key: AXObjectName): ?AXObjectModelDefinition {
-    const item = AXObjects.find(tuple => (tuple[0] === key) ? true : false);
-    return item && item[1];
-  },
-  has: function (key: AXObjectName): boolean {
-    return !!AXObjectsMap.get(key);
-  },
-  keys: function (): Array<AXObjectName> {
-    return AXObjects.map(([key]) => key);
-  },
-  values: function (): Array<AXObjectModelDefinition> {
-    return AXObjects.map(([, values]) => values);
-  }
-};
-
-export default (
-  iterationDecorator(
-    AXObjectsMap,
-    AXObjectsMap.entries(),
-  ): TAXObjectQueryMap<TAXObjects, AXObjectName, AXObjectModelDefinition>
-);
+export default create_map(AXObjects);

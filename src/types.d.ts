@@ -1,35 +1,29 @@
-/**
- * @flow
- */
-
-
-
-type AXObjectModelDefinition = {|
+export type AXObjectModelDefinition = {
   relatedConcepts: Array<AXObjectModelRelation>,
   type: 'window' | 'structure' | 'widget' | 'generic',
-|};
+};
 
-type AXObjectModelRelation = {|
+export type AXObjectModelRelation = {
   module?: 'HTML' | 'ARIA',
   concept?: AXObjectModelRelationConcept,
-|};
+};
 
 /* The concept in a related domain that informs behavior mappings.
  * Related domains include: HTML and ARIA.
  */
-type AXObjectModelRelationConcept = {|
+export type AXObjectModelRelationConcept = {
   name?: string,
   attributes?: Array<AXObjectModelRelationConceptAttribute>,
   constraints?: Array<
   | 'scoped to a details element'>,
-|};
+};
 
-type AXObjectModelRelationConceptAttribute = {|
+export type AXObjectModelRelationConceptAttribute = {
   name: string,
   value?: string,
-|};
+};
 
-type AXObjectName = 
+export type AXObjectName = 
 'AbbrRole'
 | 'AlertDialogRole'
 | 'AlertRole'
@@ -154,3 +148,18 @@ type AXObjectName =
 | 'VideoRole'
 | 'WebAreaRole'
 | 'WindowRole';
+/**
+ * A `Map`-like collection. Unlike a `Map`, `entries`, `keys` and `values`
+ * return arrays, and object keys are looked up by value.
+ */
+export interface QueryMap<K, V> {
+  entries(): Array<[K, V]>;
+  forEach(fn: (value: V, key: K, entries: Array<[K, V]>) => void, thisArg?: any): void;
+  get(key: K): V | undefined;
+  has(key: K): boolean;
+  keys(): Array<K>;
+  values(): Array<V>;
+  [Symbol.iterator](): Iterator<[K, V]>;
+}
+
+export type TAXObjects = Array<[AXObjectName, AXObjectModelDefinition]>;

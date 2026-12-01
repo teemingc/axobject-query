@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TimerRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TimerRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

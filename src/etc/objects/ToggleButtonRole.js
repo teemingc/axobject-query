@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ToggleButtonRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ToggleButtonRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

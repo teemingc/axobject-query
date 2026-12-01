@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const RegionRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RegionRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

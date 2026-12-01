@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const InlineTextBoxRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const InlineTextBoxRole = {
   relatedConcepts: [
     {
       module: 'HTML',

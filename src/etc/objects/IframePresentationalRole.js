@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const IframePresentationalRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const IframePresentationalRole = {
   relatedConcepts: [],
   type: 'window',
 };

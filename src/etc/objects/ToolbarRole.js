@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ToolbarRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ToolbarRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const MenuItemRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MenuItemRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TreeGridRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TreeGridRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

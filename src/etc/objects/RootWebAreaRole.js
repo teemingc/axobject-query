@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const RootWebAreaRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RootWebAreaRole = {
   relatedConcepts: [],
   type: 'structure',
 };
