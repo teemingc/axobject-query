@@ -2,30 +2,37 @@
 import AXObjects from './AXObjectsMap.js';
 import { create_map } from './util/create_map.js';
 
-/** @type {Array<[AXObjectModelRelationConcept, AXObjectName[]]>} */
-const elementAXObjects = [];
+/**
+ * Lists each HTML concept with the AXObjects related to it
+ */
+function element_ax_objects() {
+  /** @type {Array<[AXObjectModelRelationConcept, AXObjectName[]]>} */
+  const elementAXObjects = [];
 
-for (const [name, def] of AXObjects.entries()) {
-  if (!Array.isArray(def.relatedConcepts)) continue;
+  for (const [name, def] of AXObjects.entries()) {
+    if (!Array.isArray(def.relatedConcepts)) continue;
 
-  for (const relation of def.relatedConcepts) {
-    const concept = relation.concept;
-    if (relation.module !== 'HTML' || concept == null) continue;
+    for (const relation of def.relatedConcepts) {
+      const concept = relation.concept;
+      if (relation.module !== 'HTML' || concept == null) continue;
 
-    const json = JSON.stringify(concept);
-    const index = elementAXObjects.findIndex(([key]) => JSON.stringify(key) === json);
-    const names = index === -1 ? [] : elementAXObjects[index][1];
+      const json = JSON.stringify(concept);
+      const index = elementAXObjects.findIndex(([key]) => JSON.stringify(key) === json);
+      const names = index === -1 ? [] : elementAXObjects[index][1];
 
-    if (!names.includes(name)) {
-      names.push(name);
-    }
+      if (!names.includes(name)) {
+        names.push(name);
+      }
 
-    if (index === -1) {
-      elementAXObjects.push([concept, names]);
-    } else {
-      elementAXObjects[index] = [concept, names];
+      if (index === -1) {
+        elementAXObjects.push([concept, names]);
+      } else {
+        elementAXObjects[index] = [concept, names];
+      }
     }
   }
+
+  return elementAXObjects;
 }
 
 /**
@@ -42,7 +49,7 @@ function attributes_equal(a, b) {
   );
 }
 
-export default create_map(
-  elementAXObjects,
+export default /*#__PURE__*/ create_map(
+  /*#__PURE__*/ element_ax_objects(),
   (a, b) => a.name === b.name && attributes_equal(a.attributes, b.attributes),
 );

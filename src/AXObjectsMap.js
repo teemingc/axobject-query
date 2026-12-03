@@ -252,4 +252,4 @@ const AXObjects = [
   ['WindowRole', WindowRole]
 ];
 
-export default create_map(AXObjects);
+export default /*#__PURE__*/ create_map(AXObjects);
