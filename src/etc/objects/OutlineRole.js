@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const OutlineRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const OutlineRole = {
   relatedConcepts: [],
   type: 'structure',
 };

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ListItemRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ListItemRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

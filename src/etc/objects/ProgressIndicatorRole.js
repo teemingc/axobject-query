@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ProgressIndicatorRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ProgressIndicatorRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

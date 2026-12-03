@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SVGRootRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SVGRootRole = {
   relatedConcepts: [],
   type: 'structure',
 };

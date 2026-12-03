@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SearchBoxRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SearchBoxRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

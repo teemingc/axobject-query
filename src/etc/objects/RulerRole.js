@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const RulerRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RulerRole = {
   relatedConcepts: [],
   type: 'structure',
 };

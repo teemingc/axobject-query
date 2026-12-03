@@ -1,25 +1,18 @@
 {
   "extends": [
-    "eslint:recommended",
-    "plugin:flowtype/recommended"
+    "eslint:recommended"
   ],
   "env": {
-    "es6": true
+    "es2022": true
   },
-  "parser": "@babel/eslint-parser",
-  "plugins": [
-    "flowtype"
-  ],
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module"
+  },
   "ignorePatterns": [
-    "lib/",
     "node_modules/",
     "reports/",
-    "node_modules.nosync/",
-    "__tests-built__",
-    "coverage/",
-    ".nyc_output/",
-    "flow-typed/",
-    "flow/",
+    "coverage/"
   ],
   "overrides": [
     {
@@ -33,9 +26,6 @@
     {
       "files": [
         "__tests__/**/*.js"
-      ],
-      "extends": [
-        "eslint:recommended",
       ],
       "env": {
         "node": true

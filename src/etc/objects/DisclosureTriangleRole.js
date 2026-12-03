@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const DisclosureTriangleRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const DisclosureTriangleRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,5 +1,6 @@
 {
 	"all": true,
+	"include": ["src/**/*.js"],
 	"check-coverage": false,
 	"reporter": ["text-summary", "text", "html", "json"],
 	"lines": 86,

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const FigcaptionRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const FigcaptionRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ParagraphRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ParagraphRole = {
   relatedConcepts: [
     {
       module: 'HTML',

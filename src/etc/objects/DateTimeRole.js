@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const DateTimeRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const DateTimeRole = {
   relatedConcepts: [
     {
       module: 'HTML',

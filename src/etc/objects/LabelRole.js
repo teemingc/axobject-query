@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const LabelRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const LabelRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ColorWellRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ColorWellRole = {
   relatedConcepts: [
     {
       module: 'HTML',

@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const CanvasRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const CanvasRole = {
   relatedConcepts: [
     {
       module: 'HTML',

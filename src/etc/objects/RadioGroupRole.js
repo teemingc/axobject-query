@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const RadioGroupRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RadioGroupRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

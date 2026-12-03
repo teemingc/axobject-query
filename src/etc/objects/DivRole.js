@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const DivRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const DivRole = {
   relatedConcepts: [
     {
       module: 'HTML',

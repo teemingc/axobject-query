@@ -1,5 +1,7 @@
 # AXObject Query
 
+> **Fork notice:** this is a modified fork of [A11yance/axobject-query](https://github.com/A11yance/axobject-query). The source was converted from Flow to plain JavaScript with JSDoc types, and the package now ships as ESM only, with no build step and `"sideEffects": false`. The data and the public API are unchanged. The tests and the scripts under `scripts/` run against the new source.
+
 ![CI](https://github.com/A11yance/axobject-query/workflows/CI/badge.svg)
 
 Approximate model of the [Chrome AXObject](https://cs.chromium.org/chromium/src/third_party/WebKit/Source/modules/accessibility/AXObject.h).

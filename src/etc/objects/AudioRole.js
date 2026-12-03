@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const AudioRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const AudioRole = {
   relatedConcepts: [
     {
       module: 'HTML',

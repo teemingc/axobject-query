@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TextFieldRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TextFieldRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

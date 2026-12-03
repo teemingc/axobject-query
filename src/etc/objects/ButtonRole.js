@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ButtonRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ButtonRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

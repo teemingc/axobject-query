@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const AnnotationRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const AnnotationRole = {
   relatedConcepts: [],
   type: 'structure',
 };

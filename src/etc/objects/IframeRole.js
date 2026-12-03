@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const IframeRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const IframeRole = {
   relatedConcepts: [
     {
       module: 'HTML',

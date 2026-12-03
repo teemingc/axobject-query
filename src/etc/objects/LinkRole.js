@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const LinkRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const LinkRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

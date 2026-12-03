@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const FeedRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const FeedRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

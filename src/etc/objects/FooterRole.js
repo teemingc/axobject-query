@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const FooterRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const FooterRole = {
   relatedConcepts: [
     {
       module: 'HTML',

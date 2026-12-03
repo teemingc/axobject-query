@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ComplementaryRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ComplementaryRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

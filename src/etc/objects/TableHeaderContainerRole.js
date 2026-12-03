@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const TableHeaderContainerRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const TableHeaderContainerRole = {
   relatedConcepts: [],
   type: 'structure',
 };

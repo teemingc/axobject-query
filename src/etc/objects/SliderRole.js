@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const SliderRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SliderRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

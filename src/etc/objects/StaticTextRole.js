@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const StaticTextRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const StaticTextRole = {
   relatedConcepts: [],
   type: 'structure',
 };

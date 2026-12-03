@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ContentInfoRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ContentInfoRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

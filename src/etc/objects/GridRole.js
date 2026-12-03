@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const GridRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const GridRole = {
   relatedConcepts: [
     {
       module: 'ARIA',

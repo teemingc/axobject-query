@@ -1,7 +1,7 @@
 #!/usr/bin/env node --harmony
 
-const fs = require('fs');
-const path = require('path');
+import fs from 'fs';
+import path from 'path';
 
 const baseDir = 'src/etc/objects';
 
@@ -110,10 +110,8 @@ fs.readFile(path.join('scripts/axmodel.json'), {
       const camelName = createCamelName(name);
 
       const file = [
-        '/**',
-        ' * @flow',
-        ' */',
-        `const ${camelName}: AXObjectModelDefinition = {`,
+        "/** @type {import('../../types.js').AXObjectModelDefinition} */",
+        `const ${camelName} = {`,
         Object.keys(aria[name])
           .sort()
           .map((prop) => {
@@ -124,6 +122,7 @@ fs.readFile(path.join('scripts/axmodel.json'), {
         '};',
         '',
         `export default ${camelName};`,
+        '',
       ];
 
       fs.mkdir(path.join(baseDir), function () {
@@ -143,7 +142,7 @@ fs.readFile(path.join('scripts/axmodel.json'), {
 
 function requiresMapper (roles, depth) {
   return roles.map(role => {
-    return `${constructIndent(depth)}import ${role[1]} from './etc/objects/${role[1]}';`;
+    return `${constructIndent(depth)}import ${role[1]} from './etc/objects/${role[1]}.js';`;
   }).join('\n');
 }
 
@@ -173,57 +172,15 @@ fs.readFile(path.join('scripts/axmodel.json'), {
     // Create a rollup maps.
     fs.writeFile(
       path.join('src', `AXObjectsMap.js`),
-      '/**\n'
-      + ' * @flow\n'
-      + ' */\n'
-      + '\n'
-      + 'import iterationDecorator from \'./util/iterationDecorator\';\n'
+      "import { create_map } from './util/create_map.js';\n"
       + `${requiresMapper(literalRequires, 0)}\n`
       + `\n`
-      + 'type TAXObjectsTuple = [AXObjectName, AXObjectModelDefinition];\n'
-      + 'type TAXObjects = Array<TAXObjectsTuple>;\n'
-      + '\n'
-      + `const AXObjects: TAXObjects = [\n`
+      + "/** @type {import('./types.js').TAXObjects} */\n"
+      + `const AXObjects = [\n`
       + `${requiresCombiner(literalRequires, 1)}\n`
       + `];\n`
       + `\n`
-      + 'const AXObjectsMap: TAXObjectQueryMap<\n'
-      + '  TAXObjects,\n'
-      + '  AXObjectName,\n'
-      + '  AXObjectModelDefinition,\n'
-      + '> = {\n'
-      + '  entries: function (): TAXObjects {\n'
-      + '    return AXObjects;\n'
-      + '  },\n'
-      + '  forEach: function (\n'
-      + '    fn: (AXObjectModelDefinition, AXObjectName, TAXObjects) => void,\n'
-      + '    thisArg: any = null,\n'
-      + '  ): void {\n'
-      + '    for (let [key, values] of AXObjects) {\n'
-      + '      fn.call(thisArg, values, key, AXObjects);\n'
-      + '    }\n'
-      + '  },\n'
-      + '  get: function (key: AXObjectName): ?AXObjectModelDefinition {\n'
-      + '    const item = AXObjects.find(tuple => (tuple[0] === key) ? true : false);\n'
-      + '    return item && item[1];\n'
-      + '  },\n'
-      + '  has: function (key: AXObjectName): boolean {\n'
-      + '    return !!AXObjectsMap.get(key);\n'
-      + '  },\n'
-      + '  keys: function (): Array<AXObjectName> {\n'
-      + '    return AXObjects.map(([key]) => key);\n'
-      + '  },\n'
-      + '  values: function (): Array<AXObjectModelDefinition> {\n'
-      + '    return AXObjects.map(([, values]) => values);\n'
-      + '  }\n'
-      + '};\n'
-      + '\n'
-      + 'export default (\n'
-      + '  iterationDecorator(\n'
-      + '    AXObjectsMap,\n'
-      + '    AXObjectsMap.entries(),\n'
-      + '  ): TAXObjectQueryMap<TAXObjects, AXObjectName, AXObjectModelDefinition>\n'
-      + ');\n',
+      + 'export default /*#__PURE__*/ create_map(AXObjects);\n',
       {
         encoding: 'ascii'
       },

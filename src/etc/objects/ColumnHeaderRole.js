@@ -1,7 +1,5 @@
-/**
- * @flow
- */
-const ColumnHeaderRole: AXObjectModelDefinition = {
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const ColumnHeaderRole = {
   relatedConcepts: [
     {
       module: 'ARIA',
